@@ -1,0 +1,5 @@
+# JobTread Marketing Agencies - robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://jobtreadmarketingagencies.com/sitemap.xml
